@@ -1,0 +1,12 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+
+# Local editor and operating system files
+.DS_Store
+.idea/
+.vscode/
+
+# Local logs
+*.log
